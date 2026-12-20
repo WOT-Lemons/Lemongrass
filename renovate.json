@@ -31,6 +31,11 @@
       "description": "One uv release fans out into three updates (the builder image tag, the 'astral-sh/uv' version pinned in workflows, and the setup-uv action); group them on one branch. They mature at different times: the ghcr image has no release-age soak (see the rule above) and lands on day 0, while the two GitHub-sourced updates join the same PR once they pass the release-age gate. Merging before then means the workflow bumps follow in a second PR.",
       "matchPackageNames": ["ghcr.io/astral-sh/uv", "astral-sh/uv", "astral-sh/setup-uv"],
       "groupName": "uv"
+    },
+    {
+      "description": "Hold uv on the 0.13 series. Without this cap, a new minor reaches the builder image on day 0 while the workflow pins wait for the release-age gate, so the two end up on different minors. To adopt a new minor, change this regex. setup-uv has its own version scheme and is not capped.",
+      "matchPackageNames": ["ghcr.io/astral-sh/uv", "astral-sh/uv"],
+      "allowedVersions": "/^0\\.13\\./"
     }
   ],
   "pep621": {
