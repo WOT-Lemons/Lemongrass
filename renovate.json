@@ -28,9 +28,10 @@
       "minimumReleaseAgeBehaviour": "timestamp-optional"
     },
     {
-      "description": "One uv release fans out into three updates (the builder image tag, the 'astral-sh/uv' version pinned in workflows, and the setup-uv action); group them on one branch. They mature at different times: the ghcr image has no release-age soak (see the rule above) and lands on day 0, while the two GitHub-sourced updates join the same PR once they pass the release-age gate. Merging before then means the workflow bumps follow in a second PR.",
+      "description": "One uv release fans out into three updates (the builder image tag, the 'astral-sh/uv' version pinned in workflows, and the setup-uv action); group them on one branch. They mature at different times: the ghcr image has no release-age soak (see the rule above) and lands on day 0, while the two GitHub-sourced updates join the same PR once they pass the release-age gate. Merging before then means the workflow bumps follow in a second PR. uv is 0.x, so a new minor can contain breaking changes: separateMinorPatch puts patch updates on their own branch, and they continue to arrive while a minor PR stays open.",
       "matchPackageNames": ["ghcr.io/astral-sh/uv", "astral-sh/uv", "astral-sh/setup-uv"],
-      "groupName": "uv"
+      "groupName": "uv",
+      "separateMinorPatch": true
     }
   ],
   "pep621": {
