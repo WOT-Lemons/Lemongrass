@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.1.14](https://github.com/WOT-Lemons/Lemongrass/compare/v7.1.13...v7.1.14) (2026-12-20)
+
+
+### Dependencies
+
+* lock file maintenance ([#402](https://github.com/WOT-Lemons/Lemongrass/issues/402)) ([bbaa467](https://github.com/WOT-Lemons/Lemongrass/commit/bbaa467387a37d2d15dee8a6197153748550216e))
+* update python:3.15-slim-trixie docker digest to 614f360 ([#400](https://github.com/WOT-Lemons/Lemongrass/issues/400)) ([0f07546](https://github.com/WOT-Lemons/Lemongrass/commit/0f075469542a6a510b642c2e80a832448bddae8b))
+
 ## [7.1.13](https://github.com/WOT-Lemons/Lemongrass/compare/v7.1.12...v7.1.13) (2026-11-23)
 
 
