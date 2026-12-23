@@ -39,7 +39,7 @@ Source = "https://github.com/WOT-Lemons/Lemongrass"
 Changelog = "https://github.com/WOT-Lemons/Lemongrass/blob/main/CHANGELOG.md"
 
 [build-system]
-requires = ["uv-build>=0.13,<0.14"]
+requires = ["uv-build>=0.14,<0.15"]
 build-backend = "uv_build"
 
 [project.scripts]
